@@ -1,0 +1,35 @@
+# Build and dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Effect outputs (keep inputs, ignore generated)
+outputs/
+*.processed.png
+*.processed.jpg
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Temporary
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,31 @@
+{
+  "name": "pulpo-ui-system",
+  "version": "0.1.0",
+  "description": "A personal visual operating system — taste machine, not component library",
+  "private": true,
+  "scripts": {
+    "install:opencode": "bash scripts/pulpo-ui-install-opencode.sh",
+    "sync": "bash scripts/pulpo-ui-sync.sh",
+    "sync:push": "bash scripts/pulpo-ui-sync.sh --push",
+    "effects:halftone": "python3 effects/halftone.py",
+    "effects:scanlines": "python3 effects/scanlines.py",
+    "effects:ink-bleed": "python3 effects/ink_bleed.py",
+    "effects:archive-noise": "python3 effects/archive_noise.py",
+    "effects:crt": "python3 effects/crt.py",
+    "effects:posterize": "python3 effects/posterize.py",
+    "effects:sticker": "python3 effects/sticker_texture.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pulpo/pulpo-ui-system"
+  },
+  "keywords": [
+    "design-system",
+    "taste",
+    "visual-ideology",
+    "editorial",
+    "brutalist",
+    "anti-saas"
+  ],
+  "license": "UNLICENSED"
+}
